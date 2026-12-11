@@ -24,6 +24,30 @@
           "value": "这一猜想询问冒号理想检验能否刻画由单个元素的像给出的理想，并将有限剩余域纳入讨论。"
         }
       },
+      "review": {
+        "boundary_cases": "The target admits finite and infinite fields of arbitrary characteristic, the zero and unit ideals, and zero components. An empty family agrees with a single zero component. An empty generating tuple spans the zero ideal, whose colon test passes with the identity witness, as it does for the singleton zero tuple.",
+        "correspondence": {
+          "conclusion": "The existence of an element with the prescribed value ideal is equivalent to the conjunction of fullness and dependence of its antiderivative ideal. The frozen target states the biconditional, and the fixed upstream result disproves its sufficiency direction.",
+          "correspondence": "The Lean definition implements these predicates with ideal span, a supremum over members of an ideal, and a colon in a multivariate polynomial ring. The English and Chinese texts use the same quantifiers, inclusions and ideal extensions.",
+          "definitions": "Definition 4.1 and Remark 4.3 give the finite family of linear components and the multiplication law. The paragraph after Example 4.5 defines principality. Definitions 4.6, 4.8, 4.66 and 4.68 specify the image ideal, antiderivative ideal, fullness and the polynomial colon test.",
+          "hypotheses": "The field is arbitrary. The algebra is commutative, local and Noetherian, with its residue field identified with the ground field as an algebra. The component family and the multiplication law describe a fixed T-map throughout the ideal test.",
+          "reviewer": "site-review-sFcxKQpuO8iqaE6AOBK0pJFJENyRNJo3YVr918VjPDk",
+          "scope": "The target formalizes the numbered arbitrary-field conjecture. It uses the existential generating-tuple reading of Definition 4.68, consistent with the chosen tuple in the necessity proof of Theorem 4.76. The cited binary witness passes the colon test for every generating tuple. Questions 1.1 and 1.2 and Algorithm 4.82 have their own scopes.",
+          "source_statement": "Quan Shi, Stephen S.-T. Yau, and Huaiqing Zuo state Conjecture 4.79 in Section 4.6, English printed page 1217, PDF page 33, DOI 10.4213/im9488e. The introduction signals the extension from infinite to finite fields on printed page 1187."
+        },
+        "dependencies": "The frozen target imports Mathlib and defines the predicates directly using linear maps, ideals, local rings and multivariate polynomials. The fixed Trureturing certificate supplies the prior solution. The general tuple-independence assertion of Proposition 4.69 is absent from the construction.",
+        "domains": "The quantified objects are a field, a commutative local Noetherian algebra over it, a finite family of linear endomorphisms, and an ideal. The generic test takes place in the polynomial ring over the algebra with one variable for each chosen generator.",
+        "evidence": {
+          "audit_sha256": "0117c72416acbc7e1360b7fe0045d74ef9abe6add1a5b18b983d6b16db2e8c2e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5df22c632a990f7c418b5875563a1be60985b3f9fb1fb7c38ee8f88b8731c84b"
+        },
+        "nonvacuity": "A field viewed as its own algebra with the identity component realizes the hypotheses. The fixed refutation supplies a local Noetherian square-zero algebra with the two-element field as residue field and an ideal that meets both right-hand conditions.",
+        "preparer": "site-publication-afac994fbbe207b9a76514d9bd41f3e174133ad0",
+        "reviewer": "site-review-sFcxKQpuO8iqaE6AOBK0pJFJENyRNJo3YVr918VjPDk",
+        "source_sha256": "2e1d8ec7b16c36a9efc85708f172ca701187160264462c5d78636f2374a2352e",
+        "target_digest": "0cc20cfaef40c9713c58f7661535d6f113b09ae54b8851a4a625681503ed7076"
+      },
       "source": {
         "authors": [
           "Quan Shi",
@@ -36,7 +60,7 @@
         "revision": "afac994fbbe207b9a76514d9bd41f3e174133ad0",
         "sha256": "2e1d8ec7b16c36a9efc85708f172ca701187160264462c5d78636f2374a2352e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0cc20cfaef40c9713c58f7661535d6f113b09ae54b8851a4a625681503ed7076"
     }
   }
