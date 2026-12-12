@@ -24,6 +24,30 @@
           "value": "这一猜想询问冒号理想检验能否刻画由单个元素的像给出的理想，并将有限剩余域纳入讨论。"
         }
       },
+      "review": {
+        "boundary_cases": "The ideal quantifier includes zero and the whole algebra, the field may be finite, and zero images and empty finite tuples have their ordinary ideal interpretations.",
+        "correspondence": {
+          "conclusion": "An ideal is the value ideal of a single element if and only if it is full and its antiderivative ideal is dependent.",
+          "correspondence": "The manuscript and Lean use the same domains and ideal operations, including the coefficientwise generic image and the direction of the colon noncontainment.",
+          "definitions": "The definitions run from finite linear component families and value ideals to their ideal sums, antiderivatives, fullness and the polynomial colon test.",
+          "hypotheses": "The algebra is commutative, local and Noetherian, with residue field identified over the base field, and the multiplication inclusion holds for all pairs.",
+          "reviewer": "site-review-8lfTFW9STKc5WVIMox5uIQPV127mArCW9ZrRYMGQD8A",
+          "scope": "The target records Conjecture Four dot Seventy-Nine across all fields. The recorded later disproof addresses the whole conjecture.",
+          "source_statement": "The manuscript records the arbitrary-field conjecture in Section Four, subsection Six, and its Chinese statement has the same quantifier and biconditional."
+        },
+        "dependencies": "The target imports Mathlib for local rings, finite spans, linear maps, polynomial rings and ideal operations. The proof citation uses the fixed Trureturing theorem.",
+        "domains": "The base is a field, the algebra is commutative and local, and ideal operations take place in the algebra or its polynomial ring with finitely many indeterminates as specified.",
+        "evidence": {
+          "audit_sha256": "4fbc51755dfd0687b65b395093fa9210a69f7f2f773f0bd8eab9af633b501c8a",
+          "owner_pull_request": 3,
+          "proposal_sha256": "e9f01791f7c0d6d4f11a10c68b854d5cc593c3e4c3e0a46d2bcb49f164fd365c"
+        },
+        "nonvacuity": "The paper gives examples of T-maps and the fixed binary square-zero algebra meets the hypotheses. Its maximal ideal passes both conditions and fails principality.",
+        "preparer": "site-publication-028b3d1809d5b24c6f05b10ff654f2f666c31bd8",
+        "reviewer": "site-review-8lfTFW9STKc5WVIMox5uIQPV127mArCW9ZrRYMGQD8A",
+        "source_sha256": "7bf83241ea9d487f7c78b84dcbde011b6ed00e080cb8acf4f755e1c052681045",
+        "target_digest": "3907f7fa959562040677844f089fb9a7ea364691a207d1785b5a20f2fb5c934a"
+      },
       "source": {
         "authors": [
           "Quan Shi",
@@ -36,7 +60,7 @@
         "revision": "028b3d1809d5b24c6f05b10ff654f2f666c31bd8",
         "sha256": "7bf83241ea9d487f7c78b84dcbde011b6ed00e080cb8acf4f755e1c052681045"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3907f7fa959562040677844f089fb9a7ea364691a207d1785b5a20f2fb5c934a"
     }
   }
