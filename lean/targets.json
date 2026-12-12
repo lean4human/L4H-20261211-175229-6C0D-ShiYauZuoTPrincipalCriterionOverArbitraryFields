@@ -24,6 +24,30 @@
           "value": "这一猜想询问冒号理想检验能否刻画由单个元素的像给出的理想，并将有限剩余域纳入讨论。"
         }
       },
+      "review": {
+        "boundary_cases": "The zero and unit ideals are within the quantifier. A family of zero components gives the same value ideals as an empty family. The zero ideal has a singleton zero generating tuple and can also be spanned by an empty tuple, with the same outcome of the ideal quotient test.",
+        "correspondence": {
+          "conclusion": "An ideal is the value ideal of an element exactly when it is full and its antiderivative ideal is dependent. The source states both implications. The fixed Trureturing result refutes the implication from the two conditions to principality.",
+          "correspondence": "Ideal span implements the ideal of component values and the supremum over elements implements the sum of such ideals. The four hypotheses on the ring and scalar structures give the same domain as the paper. The generic polynomial has coefficients in the given algebra, and the ideal quotient has its two input ideals in that polynomial ring.",
+          "definitions": "Definition Four dot One and Remark Four dot Three specify the map data and multiplication law. The paragraph after Example Four dot Five defines principality. Definitions Four dot Six, Four dot Eight, Four dot Sixty-Six, and Four dot Sixty-Eight give the image of an ideal, antiderivatives, fullness, and the polynomial ideal quotient test.",
+          "hypotheses": "The conjecture ranges over arbitrary fields and commutative local Noetherian algebras over them, with the residue field identified with the ground field as an algebra. One finite family of linear endomorphisms satisfying the multiplication law is fixed throughout each ideal calculation.",
+          "reviewer": "site-review-gnsfCbPMCslEQ7b9RnVtxzaZ7YMgBON_vHkTPCYPXcc",
+          "scope": "The target covers the numbered arbitrary-field conjecture. Dependence uses a finite generating tuple as a witness, following the tuple choice in the necessity proof of Theorem Four dot Seventy-Six. The binary certificate passes the test for every generating tuple. The two introductory questions and the algorithm have separately stated scopes.",
+          "source_statement": "Conjecture Four dot Seventy-Nine is stated by Quan Shi, Stephen S.-T. Yau, and Huaiqing Zuo in Section Four, subsection Six, English printed page 1217. The introduction asks the same finite-field extension on printed page 1187."
+        },
+        "dependencies": "The target uses Mathlib linear maps, ideals, residue fields, and multivariate polynomials. The coefficient-ring annotation specifies which polynomial ring the generic variables inhabit. The solution bridge calls the Trureturing refutation at the pinned commit. The audit uses the chosen-tuple reading without assuming general tuple independence.",
+        "domains": "The base field may be finite or infinite. For each base field the algebra has a maximal ideal and an identified residue field. The polynomial ring over the algebra has one variable per chosen generator of the antiderivative ideal.",
+        "evidence": {
+          "audit_sha256": "5015cc4a3e101b4e4e825bf1e1e582985653b3a8db44f1140f110df8cc97be8b",
+          "owner_pull_request": 2,
+          "proposal_sha256": "8b73c6a17f3d789d8adc7e242cc5b819179b63dcbea7cc1c9b11112e81ef4c65"
+        },
+        "nonvacuity": "A field as an algebra over itself, with the identity component, realizes the hypotheses. The fixed binary certificate supplies a concrete finite instance where both conditions of the proposed sufficiency implication hold.",
+        "preparer": "site-publication-11fda63f75c5cf386c9c23a652d0aa957bd47b25",
+        "reviewer": "site-review-gnsfCbPMCslEQ7b9RnVtxzaZ7YMgBON_vHkTPCYPXcc",
+        "source_sha256": "c8b3122d53bc574b2b3135de7f48ed70cb6508a724911b7a3c071335172fe96c",
+        "target_digest": "fd8b55660a3f3829ab8b7b27a872220eddba563949a599f6e461bd99450da3e6"
+      },
       "source": {
         "authors": [
           "Quan Shi",
@@ -36,7 +60,7 @@
         "revision": "11fda63f75c5cf386c9c23a652d0aa957bd47b25",
         "sha256": "c8b3122d53bc574b2b3135de7f48ed70cb6508a724911b7a3c071335172fe96c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "fd8b55660a3f3829ab8b7b27a872220eddba563949a599f6e461bd99450da3e6"
     }
   }
