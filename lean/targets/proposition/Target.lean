@@ -27,7 +27,7 @@ def wishpool_target_prop : Prop :=
             smul_mem' := fun a f hf => le_trans (mul_le a f) hf
           }
           let genericElement {r : ℕ} (g : Fin r → A) : MvPolynomial (Fin r) A :=
-            Finset.sum Finset.univ fun i : Fin r => MvPolynomial.C (g i) * MvPolynomial.X i
+            Finset.sum Finset.univ fun i : Fin r => MvPolynomial.C (g i) * MvPolynomial.X (R := A) i
           let genericImage {r : ℕ} (g : Fin r → A) : Ideal (MvPolynomial (Fin r) A) := by
             classical
             exact Ideal.span (Set.range fun j =>

@@ -19,6 +19,20 @@ $$
   (Q(\sigma):Q(J)S)\not\subseteq\mathfrak m S.
 $$
 
+## Source attribution
+
+Authors: Quan Shi, Stephen S.-T. Yau, Huaiqing Zuo
+
+Location: Conjecture Four dot Seventy-Nine, Section Four, subsection Six, English printed page 1217, PDF page 33
+
+Shi, Yau, and Zuo posed the conjecture and proved the criterion over infinite fields. The Trureturing project later gave a counterexample over the field with two elements.
+
+Previous manuscript commit: `afac994fbbe207b9a76514d9bd41f3e174133ad0`
+
+## 中文题面
+
+在下述假设下，对每个理想 $I\subseteq A$，$I$ 是 $T$ 主理想是否当且仅当 $I$ 是 $T$ 满理想且 $\Delta(I)$ 是 $T$ 依赖的？
+
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
 # Lean4Human Proof Workspace
