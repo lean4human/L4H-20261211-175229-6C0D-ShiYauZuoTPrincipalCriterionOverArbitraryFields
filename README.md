@@ -27,7 +27,7 @@ Location: Conjecture Four dot Seventy-Nine, Section Four, subsection Six, Englis
 
 Shi, Yau, and Zuo posed the conjecture and proved the criterion over infinite fields. The Trureturing project later gave a counterexample over the field with two elements.
 
-Previous manuscript commit: `afac994fbbe207b9a76514d9bd41f3e174133ad0`
+Previous manuscript commit: `11fda63f75c5cf386c9c23a652d0aa957bd47b25`
 
 ## 中文题面
 
