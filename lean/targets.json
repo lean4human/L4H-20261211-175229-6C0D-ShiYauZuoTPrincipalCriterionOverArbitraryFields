@@ -33,11 +33,11 @@
         "locator": "Conjecture Four dot Seventy-Nine, Section Four, subsection Six, English printed page 1217, PDF page 33",
         "path": "README.md",
         "prior_credit": "Shi, Yau, and Zuo posed the conjecture and proved the criterion over infinite fields. The Trureturing project later gave a counterexample over the field with two elements.",
-        "revision": "11fda63f75c5cf386c9c23a652d0aa957bd47b25",
-        "sha256": "c8b3122d53bc574b2b3135de7f48ed70cb6508a724911b7a3c071335172fe96c"
+        "revision": "028b3d1809d5b24c6f05b10ff654f2f666c31bd8",
+        "sha256": "7bf83241ea9d487f7c78b84dcbde011b6ed00e080cb8acf4f755e1c052681045"
       },
       "state": "preparing",
-      "target_digest": "fd8b55660a3f3829ab8b7b27a872220eddba563949a599f6e461bd99450da3e6"
+      "target_digest": "3907f7fa959562040677844f089fb9a7ea364691a207d1785b5a20f2fb5c934a"
     }
   }
 }
